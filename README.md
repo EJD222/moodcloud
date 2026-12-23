@@ -64,7 +64,7 @@ You need PHP 8.2 or newer, Composer, Node.js, MySQL and an Azure Storage account
 ## Team
 
 - Elmalia Jane S. Diaz ([@EJD222](https://github.com/EJD222)), Back-End Developer and DevOps (Azure)
-- Kristine Angeli B. Basilio, Front-End Developer
+- Kristine Angeli B. Basilio ([@tinebasilio](https://github.com/tinebasilio)), Front-End Developer
 - Paul Trustan S. Yumang, Back-End Developer
 
 ## Acknowledgments
