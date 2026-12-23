@@ -1,66 +1,78 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<a id="readme-top"></a>
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<div align="center">
+  <h1>MoodCloud</h1>
+  <p>A web app that tells whether a piece of text sounds positive, negative or neutral.</p>
 
-## About Laravel
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+</div>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Table of Contents
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- [About](#about-the-project)
+- [Built With](#built-with)
+- [Getting Started](#getting-started)
+- [Team](#team)
+- [Acknowledgments](#acknowledgments)
+- [Copyright](#copyright)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## About The Project
 
-## Learning Laravel
+- **Analyze** typed text or a TXT, DOCX or PDF file (up to 2 MB). You can also dictate text with your microphone.
+- **See why:** positive words are highlighted in green and negative words in red, with a score
+- **History:** signed-in users can view and delete past analyses
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+The score is the number of positive words minus the number of negative words, using an opinion word list.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## Built With
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+| Area | Technology |
+| --- | --- |
+| Backend | PHP 8.2, Laravel 11 |
+| Frontend | Blade, Tailwind CSS, Alpine.js, Vite |
+| Database | MySQL |
+| File storage | Azure Blob Storage |
+| File reading | PhpWord, PdfParser |
 
-## Laravel Sponsors
+## Getting Started
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+You need PHP 8.2 or newer, Composer, Node.js, MySQL and an Azure Storage account for file uploads.
 
-### Premium Partners
+1. Clone the repository and install the packages.
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+   ```sh
+   git clone https://github.com/EJD222/moodcloud.git
+   cd moodcloud
+   composer install
+   npm install
+   ```
 
-## Contributing
+2. Copy `.env.example` to `.env`, then set your database and Azure Storage settings.
+3. Prepare the app and run it.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+   ```sh
+   php artisan key:generate
+   php artisan migrate
+   npm run build
+   php artisan serve
+   ```
 
-## Code of Conduct
+## Team
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- Elmalia Jane S. Diaz ([@EJD222](https://github.com/EJD222)), Back-End Developer and DevOps (Azure)
+- Kristine Angeli B. Basilio, Front-End Developer
+- Paul Trustan S. Yumang, Back-End Developer
 
-## Security Vulnerabilities
+## Acknowledgments
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- Opinion Lexicon by Minqing Hu and Bing Liu, from "Mining and Summarizing Customer Reviews"
 
-## License
+## Copyright
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Copyright © Elmalia Jane S. Diaz and collaborators. All rights reserved. Please don't copy, reuse or redistribute this project without permission. The opinion lexicon and third-party libraries belong to their respective owners.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
